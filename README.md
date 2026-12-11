@@ -24,29 +24,32 @@
 ## 💻 About Me
 
 ```python
-class Developer:
 
-    def __init__(self):
-        self.name = "Samir Kumar Pradhan"
-        self.education = "B.Tech Student"
-        self.university = "Parul University"
-        self.graduation = 2028
-        self.interests = [
-            "Software Development",
-            "Artificial Intelligence",
-            "Data Science"
-        ]
-        self.currently_learning = [
-            "Python",
-            "Java",
-            "SQL"
-        ]
+<h2 align="left">👨‍💻 About Me</h2>
 
-    def say_hi(self):
-        print("Thanks for visiting my GitHub profile!")
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=9B8AFB&center=true&vCenter=true&width=650&lines=Hello%2C+I'm+Samir+Kumar+Pradhan;B.Tech+Student+%7C+Developer;AI+%26+Data+Science+Enthusiast;Turning+Ideas+Into+Reality!" />
+</p>
 
-me = Developer()
-me.say_hi()
+<img align="right" width="180" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
+
+- 🎓 B.Tech Student at Parul University
+- 💻 Aspiring Software Developer
+- 🤖 Interested in Artificial Intelligence
+- 📊 Exploring Data Science
+- 🌱 Currently learning Python, Java & SQL
+- 🚀 Building real-world projects
+- 🎯 Goal: Become a skilled Software Engineer
+
+<br clear="right"/>
+
+<h3 align="left">💜 My Developer Mindset</h3>
+
+<p align="left">
+  I believe in learning, experimenting and creating.
+  Every project is another opportunity to improve my skills.
+</p>
+
 ```
 
 - 🎓 Currently pursuing B.Tech at Parul University.
