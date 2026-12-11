@@ -1,50 +1,128 @@
 
 <div align="center">
 
-# Hey! I'm Samir 👋
+  <img src="https://github.com/samirkumar467.png" width="160" style="border-radius: 50%;" alt="Samir's GitHub Avatar"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=9B8AFB&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;Aspiring+Software+Developer;AI+%26+ML+Enthusiast;Building+something+creative!" />
+  <h1>Hey there! I'm Samir 👋</h1>
 
-### Welcome to my digital world 🚀
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=79B8FF&center=true&vCenter=true&width=600&lines=B.Tech+Student+%7C+Developer;Learning+%26+Building+Every+Day;Exploring+Software+%26+Data" alt="Typing SVG"/>
 
-B.Tech Student | Developer | Tech Explorer
+  <p>
+    <img src="https://komarev.com/ghpvc/?username=samirkumar467&label=PROFILE+VIEWS&color=79B8FF&style=flat-square" alt="Profile views"/>
+  </p>
+
+  <p>
+    <a href="https://github.com/samirkumar467">
+      <img src="https://img.shields.io/badge/GitHub-samirkumar467-79B8FF?style=for-the-badge&logo=github&logoColor=white"/>
+    </a>
+  </p>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 💻 About Me
 
-- 🎓 B.Tech Student at Parul University
-- 💻 Interested in Software Development
-- 🤖 Exploring Artificial Intelligence and Machine Learning
-- 🚀 Building real-world projects
-- 🌱 Always learning something new
+```python
+class Developer:
 
-## 🛠️ My Tech Stack
+    def __init__(self):
+        self.name = "Samir Kumar Pradhan"
+        self.education = "B.Tech Student"
+        self.university = "Parul University"
+        self.graduation = 2028
+        self.interests = [
+            "Software Development",
+            "Artificial Intelligence",
+            "Data Science"
+        ]
+        self.currently_learning = [
+            "Python",
+            "Java",
+            "SQL"
+        ]
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,cpp,html,css,js,mysql,git,github,vscode" />
-</p>
+    def say_hi(self):
+        print("Thanks for visiting my GitHub profile!")
 
-## 🚀 My Projects
+me = Developer()
+me.say_hi()
+```
 
-- AI Resume Analyzer
-- Student Planner
-- Smart Expense Tracker
+- 🎓 Currently pursuing B.Tech at Parul University.
+- 💻 Interested in programming and software development.
+- 🐍 Exploring Python, Java and SQL.
+- 🧠 Interested in Artificial Intelligence and Data Science.
+- 🚀 Learning new technologies and building projects.
+- 🎯 Goal: Become a skilled software developer.
 
-## 🌐 Connect With Me
+---
 
-<p align="center">
+## 🛠️ Tech Stack & Tools
+
+<div align="center">
+
+  <img src="https://skillicons.dev/icons?i=python,java,cpp,html,css,js,mysql,git,github,vscode&theme=dark" alt="Technical skills"/>
+
+</div>
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=samirkumar467&show_icons=true&hide_border=true&bg_color=0D1117&title_color=79B8FF&icon_color=79B8FF&text_color=C9D1D9&rank_icon=github" alt="GitHub Stats"/>
+
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samirkumar467&layout=compact&hide_border=true&bg_color=0D1117&title_color=79B8FF&text_color=C9D1D9" alt="Top Languages"/>
+
+  <br/>
+
+  <img width="70%" src="https://streak-stats.demolab.com?user=samirkumar467&theme=github-dark-blue&hide_border=true&background=0D1117&ring=79B8FF&fire=79B8FF&currStreakLabel=79B8FF" alt="GitHub Streak"/>
+
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+### 1. Student Planner
+- A web-based application for managing student tasks.
+- Built using Python, Flask, SQLite and Chart.js.
+
+### 2. AI Resume Analyzer & Job Matcher
+- An AI-based project idea to analyze resumes and match job opportunities.
+- Exploring Python, NLP and Machine Learning for development.
+
+---
+
+## 🎯 Currently Working On
+
+- Improving my problem-solving skills.
+- Learning advanced Python and Java.
+- Exploring AI and Machine Learning.
+- Building practical development projects.
+
+---
+
+## 🤝 Connect With Me
+
+<div align="center">
+
   <a href="https://github.com/samirkumar467">
-    <img src="https://img.shields.io/badge/GitHub-Profile-9B8AFB?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-79B8FF?style=for-the-badge&logo=github&logoColor=black"/>
   </a>
-</p>
+
+</div>
 
 ---
 
 <div align="center">
 
-### Thanks for visiting! 💜
+  ### 💙 Thanks for visiting my profile!
+
+  **"Code. Learn. Build. Repeat."**
+
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:79B8FF&height=100&section=footer" width="100%"/>
 
 </div>
