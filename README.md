@@ -21,9 +21,7 @@
 
 ---
 
-## 💻 About Me
 
-```python
 
 <h2 align="left">👨‍💻 About Me</h2>
 
@@ -50,7 +48,6 @@
   Every project is another opportunity to improve my skills.
 </p>
 
-```
 
 - 🎓 Currently pursuing B.Tech at Parul University.
 - 💻 Interested in programming and software development.
@@ -59,7 +56,6 @@
 - 🚀 Learning new technologies and building projects.
 - 🎯 Goal: Become a skilled software developer.
 
----
 
 ## 🛠️ Tech Stack & Tools
 
